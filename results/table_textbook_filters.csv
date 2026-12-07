@@ -1,0 +1,46 @@
+noise,filter,best_k,PSNR
+Gauss σ=20,mean,3,28.266
+Gauss σ=20,median,5,28.082
+Gauss σ=20,geometric,3,27.525
+Gauss σ=20,harmonic,3,25.476
+Gauss σ=20,contra_pos,3,24.638
+Gauss σ=20,contra_neg,3,24.186
+Gauss σ=20,minimum,3,17.100
+Gauss σ=20,maximum,3,16.686
+Gauss σ=20,midpoint,3,25.863
+Đồng nhất ±40,mean,3,27.554
+Đồng nhất ±40,median,5,26.681
+Đồng nhất ±40,geometric,3,26.773
+Đồng nhất ±40,harmonic,3,24.765
+Đồng nhất ±40,contra_pos,3,23.777
+Đồng nhất ±40,contra_neg,3,23.545
+Đồng nhất ±40,minimum,3,16.784
+Đồng nhất ±40,maximum,3,16.389
+Đồng nhất ±40,midpoint,3,27.171
+Muối tiêu 10%,mean,7,24.980
+Muối tiêu 10%,median,3,32.232
+Muối tiêu 10%,geometric,7,17.874
+Muối tiêu 10%,harmonic,3,10.712
+Muối tiêu 10%,contra_pos,3,12.797
+Muối tiêu 10%,contra_neg,3,10.353
+Muối tiêu 10%,minimum,3,10.202
+Muối tiêu 10%,maximum,3,8.576
+Muối tiêu 10%,midpoint,3,13.692
+Chỉ muối 5%,mean,5,24.927
+Chỉ muối 5%,median,3,32.719
+Chỉ muối 5%,geometric,3,27.641
+Chỉ muối 5%,harmonic,3,28.291
+Chỉ muối 5%,contra_pos,3,12.916
+Chỉ muối 5%,contra_neg,3,28.399
+Chỉ muối 5%,minimum,3,24.407
+Chỉ muối 5%,maximum,3,8.579
+Chỉ muối 5%,midpoint,3,14.877
+Chỉ tiêu 5%,mean,5,25.760
+Chỉ tiêu 5%,median,3,32.547
+Chỉ tiêu 5%,geometric,7,17.316
+Chỉ tiêu 5%,harmonic,3,10.700
+Chỉ tiêu 5%,contra_pos,3,29.665
+Chỉ tiêu 5%,contra_neg,3,10.335
+Chỉ tiêu 5%,minimum,3,10.177
+Chỉ tiêu 5%,maximum,3,24.066
+Chỉ tiêu 5%,midpoint,3,16.552
